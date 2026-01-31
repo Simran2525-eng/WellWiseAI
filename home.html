@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WellWiseAI – Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadHome()">
+<div class="container">
+    <h2>Welcome, <span id="userName"></span></h2>
+    <p>Goal: <span id="goalInfo"></span></p>
+    <p>Weight: <span id="weightInfo"></span> kg || Height: <span id="heightInfo"></span> cm || Diet: <span id="dietInfo"></span></p>
+
+    <h3>💧 Water Tracker</h3>
+    <button onclick="goTo('hydra.html')">Open Water Tracker</button>
+    
+    <h3></h3>
+    <button onclick="goTo('chat.html')">Open AIChat</button>
+
+    <h3>Settings</h3>
+    <button onclick="goTo('settings.html')">Profile</button>
+    <button onclick="logout()">Logout</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WellWiseAI – Settings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Update Profile</h2>
+    <input id="weight" placeholder="Weight (kg)">
+    <input id="height" placeholder="Height (cm)">
+    <input id="condition" placeholder="Medical Condition">
+    <input id="goal" placeholder="Goal">
+    
+    <p>Diet Preference:</p>
+    <select id="dietPreference">
+        <option value="veg">Vegetarian</option>
+        <option value="nonveg">Non-Vegetarian</option>
+    </select>
+
+    <button onclick="updateProfile()">Save Changes</button>
+    <button onclick="goTo('home.html')">⬅ Back</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

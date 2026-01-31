@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HydraTrack AI - Health Hydration Coach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💧 HydraTrack AI</h1>
+    <p>Your AI-powered hydration & health coach</p>
+
+    <div class="input-section">
+        <label>Enter your weight (kg):</label><br>
+        <input type="number" id="weightInput" placeholder="e.g. 65"><br>
+        <button onclick="setGoal()">Set AI Health Goal</button>
+    </div>
+
+    <h3>🎯 Daily Goal: <span id="goalAmount">2.0</span>Liters</h3>
+
+    <div class="glass">
+        <div class="water" id="waterLevel"></div>
+    </div>
+
+    <button class="drink-btn" onclick="addWater()">I Drank 250ml</button>
+    <button onclick="resetDay()">Reset Day</button>
+
+    <p>Progress: <span id="progressPercent">0</span>%</p>
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="tip-box">
+        <h4>AI Health Coach Says:</h4>
+        <p id="aiTip">Set your goal to get AI advice.</p>
+    </div>
+
+    <p>🔥 Hydration Streak: <span id="streak">0</span> days</p>
+
+    <div class="reminder">
+        <button onclick="enableReminders()">AI Reminders</button>
+        <p>Smart reminders based on your behavior</p>
+    </div>
+
+    <br>
+    <button onclick="goTo('home.html')">⬅ Back</button>
+</div>
+
+<script src="hydra.js"></script>
+</body>
+</html>
